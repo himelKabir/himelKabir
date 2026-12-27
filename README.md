@@ -2,7 +2,7 @@
 
 **Computer Science & Engineering · Daffodil International University · Bangladesh**
 
-[Academic website](https://himelkabir.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=4lVZk94AAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0009-3338-6900) · [LinkedIn](https://www.linkedin.com/in/himel1816/)
+[Academic website](https://himelkabir.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=4lVZk94AAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0009-3338-6900) · [ResearchGate](https://www.researchgate.net/profile/Md-Borhan-Himel) · [LinkedIn](https://www.linkedin.com/in/himel1816/)
 
 I study machine learning, deep learning, and explainable AI. My research starts with a question: **When a model scores well, what has it actually learned?**
 
